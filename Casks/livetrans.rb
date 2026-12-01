@@ -1,6 +1,6 @@
 cask "livetrans" do
-  version "0.2.13"
-  sha256 "10dd902842bc63f4b3f35f31d990aa91173e4ead4e3d7d67504d0eef58d6802a"
+  version "0.2.14"
+  sha256 "f75cbb54ea975b15f6beae5a59306cc4e913ea8058fdfd52c75597481277922c"
 
   url "https://github.com/graywzc/live-trans/releases/download/v#{version}/LiveTrans.zip"
   name "LiveTrans"
